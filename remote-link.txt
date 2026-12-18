@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://investing-river-villas-defense.trycloudflare.com/vnc.html
+URL       : https://champagne-hub-pete-robust.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-18 10:50:50
+Created   : 2026-12-18 19:29:31
 =======================================================
