@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://genesis-sheep-consistently-applicable.trycloudflare.com/vnc.html
+URL       : https://renewal-junior-architect-operators.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-21 03:41:45
+Created   : 2026-12-21 12:35:00
 =======================================================
