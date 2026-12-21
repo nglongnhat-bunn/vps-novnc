@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://karl-jewel-spaces-repeated.trycloudflare.com/vnc.html
+URL       : https://genesis-sheep-consistently-applicable.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-20 23:02:42
+Created   : 2026-12-21 03:41:45
 =======================================================
