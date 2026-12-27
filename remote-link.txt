@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://aug-outputs-does-summer.trycloudflare.com/vnc.html
+URL       : https://adware-possible-trance-edges.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-26 23:21:51
+Created   : 2026-12-27 03:56:39
 =======================================================
